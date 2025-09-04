@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <title>Odrick Smith | Portfolio</title>
+    <meta name="description" content="Portfolio of Odrick Smith — Website Developer, Designer, Video Editor, Game Designer, and Animator." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="assets/css/style.css" />
+    <link rel="icon" href="assets/images/favicon.png" />
+  </head>
+  <body>
+    <header class="site-header" id="home">
+      <div class="container nav-container">
+        <div class="brand">
+          <span class="brand-mark">OS</span>
+          <span class="brand-name">Odrick Smith</span>
+        </div>
+        <nav class="site-nav" aria-label="Primary">
+          <button class="nav-toggle" aria-label="Toggle navigation" aria-expanded="false">☰</button>
+          <ul class="nav-links">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero container">
+        <div class="hero-text">
+          <h1>Hi, I'm <span class="accent">Odrick</span>.</h1>
+          <p class="hero-subtitle">
+            I am a
+            <span class="role-rotator" aria-live="polite">
+              Website Developer
+            </span>
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#projects">View Projects</a>
+            <a class="btn btn-outline" href="#contact">Get In Touch</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <div class="profile-wrap">
+            <img src="assets/images/Smith_normal.jpg" alt="Portrait of Odrick Smith" class="profile-photo" />
+            <div class="badge-group">
+              <span class="badge gold">Animator</span>
+              <span class="badge blue">Designer</span>
+              <span class="badge red">Developer</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="about container" id="about">
+        <h2 class="section-title">About</h2>
+        <div class="about-grid">
+          <div>
+            <p>
+              I'm a Rwandan high school student at Ecole des Sciences de Byimana, currently in Grade 11 (2025), born in 2010. I started learning computers at the age of 10 thanks to my cousin Billy, my role model, who also gave me my first computer. Since then, I've been building and exploring the digital world.
+            </p>
+            <p>
+              I work as a <strong>website developer</strong>, <strong>website designer</strong>, <strong>video editor</strong>, <strong>game designer</strong>, and <strong>animator</strong>. I am skilled in <strong>HTML</strong>, <strong>CSS</strong>, <strong>JavaScript</strong>, <strong>C++</strong>, <strong>Python</strong>, and <strong>Django</strong>. For animation and video editing, I primarily use <strong>Blender</strong>, and sometimes other tools.
+            </p>
+            <p>
+              Beyond tech, I enjoy <strong>drawing</strong> and <strong>reading novels</strong>.
+            </p>
+          </div>
+          <ul class="skill-list">
+            <li>HTML / CSS / JavaScript</li>
+            <li>C++ / Python / Django</li>
+            <li>UI/UX Design</li>
+            <li>Blender (Animation, Video Editing)</li>
+            <li>Game Prototyping</li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="projects container" id="projects">
+        <h2 class="section-title">Projects</h2>
+        <div class="project-grid">
+          <article class="project-card">
+            <h3>E‑Commerce Application</h3>
+            <p>
+              A modern, scalable storefront with product search, cart, and checkout. Focused on performance and accessibility.
+            </p>
+            <button class="btn btn-small btn-outline" data-demo-target="#demo-commerce">View Demo</button>
+          </article>
+          <article class="project-card">
+            <h3>Online Game Hub</h3>
+            <p>
+              A collection of casual web games with leaderboards and profiles, designed for fun and community.
+            </p>
+            <button class="btn btn-small btn-outline" data-demo-target="#demo-game">Play Mini Demo</button>
+          </article>
+          <article class="project-card">
+            <h3>Phone Advisor AI (Personalities)</h3>
+            <p>
+              An AI assistant with selectable personalities like "Best Friend" or "Lover" to tailor advice and tone.
+            </p>
+            <button class="btn btn-small btn-outline" data-demo-target="#demo-advisor">Try Personality Demo</button>
+          </article>
+          <article class="project-card">
+            <h3>Health Aid & First‑Aid AI</h3>
+            <p>
+              A prompt-based guide that helps identify possible conditions and offers first-aid and healthy habit tips.
+            </p>
+            <button class="btn btn-small btn-outline" data-demo-target="#demo-health">Try Health Demo</button>
+          </article>
+        </div>
+
+        <div class="demos">
+          <div class="demo" id="demo-commerce" hidden>
+            <h4>Cart Demo</h4>
+            <div class="demo-commerce">
+              <div class="product">
+                <span>Wireless Headphones</span>
+                <button class="btn btn-small btn-primary" data-add-to-cart>+ Add</button>
+              </div>
+              <div class="product">
+                <span>Mechanical Keyboard</span>
+                <button class="btn btn-small btn-primary" data-add-to-cart>+ Add</button>
+              </div>
+              <div class="cart-status">Items in cart: <strong data-cart-count>0</strong></div>
+            </div>
+          </div>
+
+          <div class="demo" id="demo-game" hidden>
+            <h4>Reflex Mini‑Game</h4>
+            <div class="demo-game">
+              <p>Click the gold square as fast as you can!</p>
+              <div class="play-area" data-play-area>
+                <div class="target" data-target></div>
+              </div>
+              <div class="score">Best time: <span data-best>—</span></div>
+              <button class="btn btn-small" data-start-game>Start</button>
+            </div>
+          </div>
+
+          <div class="demo" id="demo-advisor" hidden>
+            <h4>Phone Advisor AI (Personality Mock)</h4>
+            <div class="demo-advisor">
+              <label class="input">
+                <span>Personality</span>
+                <select data-persona>
+                  <option>Best Friend</option>
+                  <option>Lover</option>
+                  <option>Coach</option>
+                  <option>Professional</option>
+                </select>
+              </label>
+              <label class="input">
+                <span>Ask something</span>
+                <input type="text" placeholder="e.g., Should I buy this phone?" data-user-q />
+              </label>
+              <button class="btn btn-small btn-primary" data-ask>Ask</button>
+              <div class="chat" data-chat></div>
+            </div>
+          </div>
+
+          <div class="demo" id="demo-health" hidden>
+            <h4>Health & First‑Aid Helper (Mock)</h4>
+            <div class="demo-health">
+              <label class="input">
+                <span>Symptoms</span>
+                <input type="text" placeholder="e.g., headache, mild fever" data-symptoms />
+              </label>
+              <button class="btn btn-small btn-primary" data-check-health>Get Tips</button>
+              <ul class="tips" data-tips></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="services container" id="services">
+        <h2 class="section-title">Services</h2>
+        <div class="services-grid">
+          <div class="service">
+            <h3>Custom Websites</h3>
+            <p>
+              From landing pages to full e‑commerce, I build fast, accessible, and SEO‑friendly sites with modern stacks.
+            </p>
+            <p class="muted">Demo: Try the cart interactions in Projects → E‑Commerce.</p>
+          </div>
+          <div class="service">
+            <h3>Game Prototypes</h3>
+            <p>
+              I design playful mechanics and prototypes you can ship to the web or expand into larger titles.
+            </p>
+            <p class="muted">Demo: Test your reflex in the mini‑game.</p>
+          </div>
+          <div class="service">
+            <h3>AI‑Powered Assistants</h3>
+            <p>
+              Conversational tools that adapt tone and personality for better user engagement and guidance.
+            </p>
+            <p class="muted">Demo: Ask the Phone Advisor with different personalities.</p>
+          </div>
+          <div class="service">
+            <h3>Health Guidance Tools</h3>
+            <p>
+              Non‑diagnostic assistants that provide first‑aid steps and healthy routine suggestions.
+            </p>
+            <p class="muted">Demo: Enter symptoms to get general tips.</p>
+          </div>
+          <div class="service">
+            <h3>Design, Animation & Editing</h3>
+            <p>
+              Clean UI/UX, motion graphics, and video edits using Blender and complementary tools.
+            </p>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact container" id="contact">
+        <h2 class="section-title">Contact</h2>
+        <div class="contact-grid">
+          <form class="contact-form" id="contactForm" novalidate>
+            <div class="grid-2">
+              <label class="input">
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your name" required />
+              </label>
+              <label class="input">
+                <span>Email</span>
+                <input type="email" name="email" placeholder="you@example.com" required />
+              </label>
+            </div>
+            <label class="input">
+              <span>Phone</span>
+              <input type="tel" name="phone" placeholder="Optional" />
+            </label>
+            <label class="input">
+              <span>Message</span>
+              <textarea name="message" rows="5" placeholder="How can I help?" required></textarea>
+            </label>
+            <button class="btn btn-primary" type="submit">Send Message</button>
+            <p class="form-status" role="status" aria-live="polite"></p>
+          </form>
+
+          <div class="contact-info">
+            <h3>Reach me directly</h3>
+            <ul>
+              <li><strong>Phone:</strong> <a href="tel:+250734625163">0734625163</a></li>
+              <li><strong>Email:</strong> <a href="mailto:smithodrick@gmail.com">smithodrick@gmail.com</a></li>
+              <li><strong>Email:</strong> <a href="mailto:smithodrick@outlook.com">smithodrick@outlook.com</a></li>
+              <li><strong>Location:</strong> Rwanda</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>© 2025 Odrick Smith. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="assets/js/main.js" defer></script>
+  </body>
+  </html>
+
+
